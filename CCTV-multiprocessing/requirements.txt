@@ -1,0 +1,11 @@
+opencv-python>=4.5.0
+numpy==1.23.5
+tritonclient[grpc]>=2.20.0
+ffmpegcv>=0.1.0
+pytz>=2021.1
+shapely==1.8.5
+pymysql>=1.0.0
+minio>=7.0.0
+ray[default]>=2.0.0
+
+

@@ -1,0 +1,45 @@
+name: "IntegratedAnalyzer"
+backend: "python"
+
+model_transaction_policy {
+  decoupled: True
+}
+
+instance_group [
+    {
+      count: 1
+      kind: KIND_CPU
+    }
+]
+
+input [
+  {
+    name: "message_type"
+    data_type: TYPE_UINT8
+    dims: [ 1 ]
+  }
+]
+
+input [
+  {
+    name: "message"
+    data_type: TYPE_STRING
+    dims: [ 1 ]
+  }
+]
+
+output [
+  {
+    name: "finish_indicator"
+    data_type: TYPE_UINT8
+    dims: [ 1 ]
+  }
+]
+output [
+  {
+    name: "result"
+    data_type: TYPE_STRING
+    dims: [ 1 ]
+  }
+]
+
